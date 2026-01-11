@@ -1,0 +1,192 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 500px;
+  width: 100%;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 30px;
+  color: white;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.app-header h1 {
+  font-size: 2.5rem;
+  font-weight: 300;
+}
+
+.calculator {
+  background-color: #1c1c1c;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+.display {
+  background-color: #222;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  text-align: right;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.display-history {
+  color: #888;
+  font-size: 1.2rem;
+  min-height: 25px;
+  word-break: break-all;
+}
+
+.display-value {
+  color: white;
+  font-size: 3rem;
+  font-weight: 300;
+  word-break: break-all;
+  overflow-wrap: break-word;
+}
+
+.keypad {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.keypad-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.key {
+  border: none;
+  border-radius: 12px;
+  font-size: 1.5rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+}
+
+.key:active {
+  transform: scale(0.95);
+}
+
+.key-digit {
+  background-color: #505050;
+  color: white;
+}
+
+.key-digit:hover {
+  background-color: #606060;
+}
+
+.key-zero {
+  background-color: #505050;
+  color: white;
+  flex: 2;
+}
+
+.key-zero:hover {
+  background-color: #606060;
+}
+
+.key-operation {
+  background-color: #ff9500;
+  color: white;
+}
+
+.key-operation:hover {
+  background-color: #ffaa33;
+}
+
+.key-clear,
+.key-backspace {
+  background-color: #a6a6a6;
+  color: #1c1c1c;
+}
+
+.key-clear:hover,
+.key-backspace:hover {
+  background-color: #b8b8b8;
+}
+
+.key-equals {
+  background-color: #ff9500;
+  color: white;
+  flex: 1;
+}
+
+.key-equals:hover {
+  background-color: #ffaa33;
+}
+
+.key-decimal {
+  background-color: #505050;
+  color: white;
+}
+
+.key-decimal:hover {
+  background-color: #606060;
+}
+
+.app-footer {
+  margin-top: 30px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+}
+
+/* Адаптивность */
+@media (max-width: 480px) {
+  .app-header h1 {
+    font-size: 2rem;
+  }
+
+  .calculator {
+    padding: 15px;
+  }
+
+  .display {
+    padding: 15px;
+    min-height: 100px;
+  }
+
+  .display-value {
+    font-size: 2.5rem;
+  }
+
+  .key {
+    height: 60px;
+    font-size: 1.3rem;
+  }
+}
